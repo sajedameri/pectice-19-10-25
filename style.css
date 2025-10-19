@@ -1,0 +1,78 @@
+input[type=text] {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  box-sizing: border-box;
+  border: 2px solid red;
+  border-radius: 8px;
+  background-color: rgb(228, 199, 228);
+}
+
+input[type=text]:focus {
+  background-color: lightblue;
+}
+
+input[type=search] {
+  width: 100%;
+  box-sizing: border-box;
+  border: 2px solid #551414;
+  border-radius: 25px;
+  font-size: 26px;
+  background-color: rgb(182, 157, 157);
+  background-image: url('search.png');
+   
+  background-repeat: no-repeat;
+background-position: 30px;
+  background-size: contain;
+  padding: 12px 20px 12px 40px;
+ 
+}
+
+select {
+  width: 100%;
+  padding: 16px 20px;
+  border: none;
+  border-radius: 4px;
+  background-color: #f1f1f1;
+}
+input[type=button], input[type=submit] {
+  background-color: #04AA6D;
+  border: none;
+  color: white;
+  padding: 16px 32px;
+  text-decoration: none;
+  margin: 4px 2px;
+  cursor: pointer;
+}
+input[type=reset]{
+background-color: #e859a3;
+  border: none;
+  color: rgb(23, 21, 21);
+  padding: 16px 32px;
+  text-decoration: none;
+  margin: 4px 2px;
+  cursor: pointer;
+}
+
+.c1{
+    background-color: rgb(239, 173, 226);
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+@media screen and (max-width: 600px) {
+  label,
+  input[type=text],
+  input[type=search],
+  input[type=submit],
+  input[type=reset],
+  input[type=button],
+  select{
+    flex: 100%;
+    min-width: 100%;
+  }
+}
